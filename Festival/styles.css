@@ -1,0 +1,86 @@
+/* =====================================================
+   styles.css - Festival Eco del Barranco
+   Actividad 3.1 (continuación de la 2.3)
+   ===================================================== */
+
+/* ===== ESTILOS GENERALES ===== */
+body {
+  background-color: #fef6fb;
+  color: #3d3a4b;
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 16px;
+}
+
+h1, h2, h3 {
+  color: #7a56b0;
+}
+
+h1 {
+  font-size: 36px;
+}
+
+h2 {
+  font-size: 26px;
+}
+
+h3 {
+  font-size: 20px;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* ===== CABECERA ===== */
+header {
+  background-color: #d9c8f2;
+  text-align: center;
+}
+
+header h1 {
+  color: #3d2c5e;
+}
+
+/* ===== MENÚ DE NAVEGACIÓN ===== */
+nav li, footer li {
+  display: inline;
+  margin: 0 8px;
+}
+
+nav ul, footer ul {
+  list-style: none;
+}
+
+/* ===== TABLA DEL PROGRAMA ===== */
+table {
+  border: 1px solid #3d3a4b;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #3d3a4b;
+  padding: 6px;
+}
+
+th {
+  background-color: #c8e6e0;
+}
+
+/* ===== FORMULARIO Y BOTONES ===== */
+button {
+  background-color: #a8d5ba;
+  color: #1f3b2c;
+  font-size: 16px;
+}
+
+/* ===== ASIDES ===== */
+aside {
+  background-color: #fff1d6;
+  padding: 5px 15px;
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+  background-color: #cfe5f5;
+  text-align: center;
+}
