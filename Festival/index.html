@@ -11,17 +11,18 @@
   <header id="inicio">
     <h1>Festival Eco del Barranco</h1>
     <p>La música y la cultura de Gran Canaria suenan en Agüimes</p>
-    <nav>
-      <ul>
-        <li><a href="#presentacion">Presentación</a></li>
-        <li><a href="#artistas">Artistas</a></li>
-        <li><a href="#programa">Programa</a></li>
-        <li><a href="#consejos">Consejos</a></li>
-        <li><a href="#inscripcion">Inscripción</a></li>
-        <li><a href="#privacidad">Privacidad</a></li>
-      </ul>
-    </nav>
   </header>
+
+  <nav>
+    <ul>
+      <li><a href="#presentacion">Presentación</a></li>
+      <li><a href="#artistas">Artistas</a></li>
+      <li><a href="#programa">Programa</a></li>
+      <li><a href="#consejos">Consejos</a></li>
+      <li><a href="#inscripcion">Inscripción</a></li>
+      <li><a href="#privacidad">Privacidad</a></li>
+    </ul>
+  </nav>
 
   <main>
     <section id="presentacion">
@@ -41,32 +42,34 @@
     <section id="artistas">
       <h2>Artistas y actividades</h2>
 
-      <article>
-        <figure>
-          <img src="img/timplistas.jpg" alt="Cuatro músicos con timples sentados en un escenario de madera" width="300">
-          <figcaption>Los Timplistas del Sur en el ensayo del año pasado.</figcaption>
-        </figure>
-        <h3>Los Timplistas del Sur</h3>
-        <p>Grupo de folclore canario con cuatro timples y una guitarra. Tocan isas, folías y alguna canción propia. Actúan el viernes por la tarde.</p>
-      </article>
+      <div class="galeria">
+        <article>
+          <figure>
+            <img src="img/timplistas.jpg" alt="Cuatro músicos con timples sentados en un escenario de madera" width="300">
+            <figcaption>Los Timplistas del Sur en el ensayo del año pasado.</figcaption>
+          </figure>
+          <h3>Los Timplistas del Sur</h3>
+          <p>Grupo de folclore canario con cuatro timples y una guitarra. Tocan isas, folías y alguna canción propia. Actúan el viernes por la tarde.</p>
+        </article>
 
-      <article>
-        <figure>
-          <img src="img/marea-baja.jpg" alt="Banda de pop rock tocando de noche con luces azules" width="300">
-          <figcaption>Marea Baja, la banda de pop rock de Vecindario.</figcaption>
-        </figure>
-        <h3>Marea Baja</h3>
-        <p>Banda de pop rock formada por cinco amigos del instituto. Presentan su primer disco con canciones sobre el mar y la vida en la isla. Cierran el sábado por la noche.</p>
-      </article>
+        <article>
+          <figure>
+            <img src="img/marea-baja.jpg" alt="Banda de pop rock tocando de noche con luces azules" width="300">
+            <figcaption>Marea Baja, la banda de pop rock de Vecindario.</figcaption>
+          </figure>
+          <h3>Marea Baja</h3>
+          <p>Banda de pop rock formada por cinco amigos del instituto. Presentan su primer disco con canciones sobre el mar y la vida en la isla. Cierran el sábado por la noche.</p>
+        </article>
 
-      <article>
-        <figure>
-          <img src="img/taller-percusion.jpg" alt="Niños y niñas tocando tambores en círculo en una plaza" width="300">
-          <figcaption>Taller de percusión en la plaza.</figcaption>
-        </figure>
-        <h3>Taller de percusión Tambores del Barranco</h3>
-        <p>Taller abierto para aprender ritmos básicos con tambores y cajones. No hace falta experiencia ni llevar instrumento. Es el domingo por la mañana.</p>
-      </article>
+        <article>
+          <figure>
+            <img src="img/taller-percusion.jpg" alt="Niños y niñas tocando tambores en círculo en una plaza" width="300">
+            <figcaption>Taller de percusión en la plaza.</figcaption>
+          </figure>
+          <h3>Taller de percusión Tambores del Barranco</h3>
+          <p>Taller abierto para aprender ritmos básicos con tambores y cajones. No hace falta experiencia ni llevar instrumento. Es el domingo por la mañana.</p>
+        </article>
+      </div>
     </section>
 
     <section id="programa">
@@ -126,29 +129,6 @@
           </tr>
         </tbody>
       </table>
-    </section>
-
-    <section id="consejos">
-      <h2>Consejos y servicios</h2>
-
-      <h3>Recomendaciones para asistir</h3>
-      <ol>
-        <li>Llega con tiempo, porque los conciertos de la noche se llenan.</li>
-        <li>Lleva una botella reutilizable para rellenarla en los puntos de agua.</li>
-        <li>Usa calzado cómodo, hay mucho suelo empedrado.</li>
-        <li>Ponte protección solar y gorra para las actividades de por el día.</li>
-        <li>Mira el programa antes de venir para no perderte lo que más te interesa.</li>
-      </ol>
-
-      <h3>Servicios disponibles</h3>
-      <ul>
-        <li>Puestos de comida y bebida</li>
-        <li>Aseos en todos los escenarios</li>
-        <li>Zona infantil con juegos</li>
-        <li>Punto de información y objetos perdidos</li>
-        <li>Aparcamiento gratuito en el polideportivo</li>
-      </ul>
-      <p>Si quieres conocer más sitios para visitar durante el fin de semana, mira la web de <a href="https://www.grancanaria.com" target="_blank" rel="noopener">turismo de Gran Canaria</a>.</p>
     </section>
 
     <section id="inscripcion">
@@ -236,19 +216,42 @@
       </ul>
       <p>Usaremos estos datos solo para gestionar tu participación en el festival y para contactar contigo si hay algún cambio. No se ceden a terceros y se borrarán una vez termine el evento.</p>
     </section>
-
-    <aside>
-      <h2>Información de interés</h2>
-      <h3>Normas de participación</h3>
-      <ul>
-        <li>No se permite entrar con cristal.</li>
-        <li>Los menores de 12 años deben ir acompañados.</li>
-        <li>Hay que respetar el horario de cada actividad.</li>
-      </ul>
-      <h3>Cómo llegar</h3>
-      <p>Hay guaguas desde Vecindario y desde Las Palmas de Gran Canaria. Puedes consultar los horarios en <a href="https://www.guaguasglobal.com" target="_blank" rel="noopener">Global</a>. Se recomienda no venir en coche al casco.</p>
-    </aside>
   </main>
+
+  <aside id="normas">
+    <h2>Información de interés</h2>
+    <h3>Normas de participación</h3>
+    <ul>
+      <li>No se permite entrar con cristal.</li>
+      <li>Los menores de 12 años deben ir acompañados.</li>
+      <li>Hay que respetar el horario de cada actividad.</li>
+    </ul>
+    <h3>Cómo llegar</h3>
+    <p>Hay guaguas desde Vecindario y desde Las Palmas de Gran Canaria. Puedes consultar los horarios en <a href="https://www.guaguasglobal.com" target="_blank" rel="noopener">Global</a>. Se recomienda no venir en coche al casco.</p>
+  </aside>
+
+  <aside id="consejos">
+    <h2>Consejos y servicios</h2>
+
+    <h3>Recomendaciones para asistir</h3>
+    <ol>
+      <li>Llega con tiempo, porque los conciertos de la noche se llenan.</li>
+      <li>Lleva una botella reutilizable para rellenarla en los puntos de agua.</li>
+      <li>Usa calzado cómodo, hay mucho suelo empedrado.</li>
+      <li>Ponte protección solar y gorra para las actividades de por el día.</li>
+      <li>Mira el programa antes de venir para no perderte lo que más te interesa.</li>
+    </ol>
+
+    <h3>Servicios disponibles</h3>
+    <ul>
+      <li>Puestos de comida y bebida</li>
+      <li>Aseos en todos los escenarios</li>
+      <li>Zona infantil con juegos</li>
+      <li>Punto de información y objetos perdidos</li>
+      <li>Aparcamiento gratuito en el polideportivo</li>
+    </ul>
+    <p>Si quieres conocer más sitios para visitar durante el fin de semana, mira la web de <a href="https://www.grancanaria.com" target="_blank" rel="noopener">turismo de Gran Canaria</a>.</p>
+  </aside>
 
   <footer>
     <p>&copy; 2027 Festival Eco del Barranco. Todos los derechos reservados.</p>

@@ -31,6 +31,46 @@ img {
   max-width: 100%;
 }
 
+/* ===== MAQUETACIÓN PRINCIPAL CON GRID (ejemplo 4) ===== */
+body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  grid-template-areas:
+    "header header"
+    "nav nav"
+    "main aside1"
+    "main aside2"
+    "footer footer";
+  gap: 15px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 15px;
+}
+
+header {
+  grid-area: header;
+}
+
+nav {
+  grid-area: nav;
+}
+
+main {
+  grid-area: main;
+}
+
+#normas {
+  grid-area: aside1;
+}
+
+#consejos {
+  grid-area: aside2;
+}
+
+footer {
+  grid-area: footer;
+}
+
 /* ===== CABECERA ===== */
 header {
   background-color: #d9c8f2;
@@ -83,4 +123,18 @@ aside {
 footer {
   background-color: #cfe5f5;
   text-align: center;
+}
+
+/* ===== ADAPTACIÓN A PANTALLAS PEQUEÑAS ===== */
+@media (max-width: 800px) {
+  body {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "header"
+      "nav"
+      "main"
+      "aside1"
+      "aside2"
+      "footer";
+  }
 }
