@@ -239,11 +239,68 @@ tbody tr:hover {
   background-color: #fff1d6;
 }
 
-/* ===== FORMULARIO Y BOTONES ===== */
+/* ===== FORMULARIO DE INSCRIPCIÓN ===== */
+form fieldset {
+  background-color: #ffffff;
+  border: 1px solid #d9c8f2;
+  border-radius: 12px;
+  padding: 10px 20px;
+  margin-bottom: 15px;
+}
+
+legend {
+  font-weight: bold;
+  color: #7a56b0;
+  padding: 0 8px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 420px;
+  padding: 8px;
+  border: 1px solid #b9a6d6;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #3d3a4b;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #7a56b0;
+  box-shadow: 0 0 6px rgba(122, 86, 176, 0.5);
+}
+
+input[type="radio"], input[type="checkbox"] {
+  margin-left: 10px;
+}
+
 button {
   background-color: #a8d5ba;
   color: #1f3b2c;
   font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 28px;
+  cursor: pointer;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #8ec7a6;
+  transform: scale(1.05);
 }
 
 /* ===== ASIDES (COLUMNA LATERAL) ===== */
