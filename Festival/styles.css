@@ -9,26 +9,35 @@ body {
   color: #3d3a4b;
   font-family: Verdana, Arial, sans-serif;
   font-size: 16px;
+  line-height: 1.5;
 }
 
 h1, h2, h3 {
   color: #7a56b0;
+  font-family: Georgia, "Times New Roman", serif;
 }
 
 h1 {
-  font-size: 36px;
+  font-size: 40px;
+  margin: 0 0 5px 0;
 }
 
 h2 {
-  font-size: 26px;
+  font-size: 28px;
+  margin-top: 5px;
 }
 
 h3 {
-  font-size: 20px;
+  font-size: 21px;
+}
+
+a {
+  color: #5b3f94;
 }
 
 img {
   max-width: 100%;
+  border-radius: 10px;
 }
 
 /* ===== MAQUETACIÓN PRINCIPAL CON GRID (ejemplo 4) ===== */
@@ -75,35 +84,159 @@ footer {
 header {
   background-color: #d9c8f2;
   text-align: center;
+  padding: 25px 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
 
 header h1 {
   color: #3d2c5e;
 }
 
-/* ===== MENÚ DE NAVEGACIÓN ===== */
-nav li, footer li {
-  display: inline;
-  margin: 0 8px;
+header p {
+  font-size: 18px;
+  font-style: italic;
+  margin: 0;
 }
 
-nav ul, footer ul {
+/* ===== MENÚ DE NAVEGACIÓN (FLEXBOX) ===== */
+nav {
+  background-color: #b9a3e3;
+  border-radius: 15px;
+  padding: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+nav ul {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 10px;
   list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  display: block;
+  color: #2f2150;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+nav a:hover {
+  background-color: #fde2ec;
+  transform: scale(1.08);
+}
+
+/* ===== SECCIONES DEL FESTIVAL ===== */
+main section {
+  border: 1px solid #e6d9f5;
+  border-radius: 15px;
+  padding: 15px 25px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+#presentacion {
+  background-color: #ffffff;
+  border-left: 8px solid #d9c8f2;
+}
+
+#artistas {
+  background-color: #f6effb;
+}
+
+#programa {
+  background-color: #eaf6f2;
+}
+
+#inscripcion {
+  background-color: #fdeef4;
+}
+
+#privacidad {
+  background-color: #fff8e6;
+}
+
+/* ===== GALERÍA DE ARTISTAS (TARJETAS) ===== */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+}
+
+.galeria article {
+  background-color: #ffffff;
+  border: 1px solid #e0d2f2;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.galeria article:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.galeria figure {
+  margin: 0 0 10px 0;
+}
+
+.galeria img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.galeria figcaption {
+  font-size: 13px;
+  font-style: italic;
+  margin-top: 5px;
+}
+
+.galeria h3 {
+  margin: 5px 0;
 }
 
 /* ===== TABLA DEL PROGRAMA ===== */
 table {
-  border: 1px solid #3d3a4b;
+  width: 100%;
+  background-color: #ffffff;
+  border: 1px solid #b9a6d6;
   border-collapse: collapse;
 }
 
+caption {
+  font-weight: bold;
+  padding: 8px;
+}
+
 th, td {
-  border: 1px solid #3d3a4b;
-  padding: 6px;
+  border: 1px solid #b9a6d6;
+  padding: 10px;
+  text-align: left;
 }
 
 th {
   background-color: #c8e6e0;
+  color: #2f4a45;
+}
+
+tbody tr {
+  transition: background-color 0.2s;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f6effb;
+}
+
+tbody tr:hover {
+  background-color: #fff1d6;
 }
 
 /* ===== FORMULARIO Y BOTONES ===== */
@@ -113,16 +246,38 @@ button {
   font-size: 16px;
 }
 
-/* ===== ASIDES ===== */
+/* ===== ASIDES (COLUMNA LATERAL) ===== */
 aside {
+  border-radius: 15px;
+  padding: 10px 20px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+#normas {
   background-color: #fff1d6;
-  padding: 5px 15px;
+  border: 1px solid #f2c58c;
+}
+
+#consejos {
+  background-color: #e6f1fb;
+  border: 1px solid #b7d4ee;
 }
 
 /* ===== PIE DE PÁGINA ===== */
 footer {
   background-color: #cfe5f5;
   text-align: center;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+footer ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
 }
 
 /* ===== ADAPTACIÓN A PANTALLAS PEQUEÑAS ===== */
@@ -136,5 +291,11 @@ footer {
       "aside1"
       "aside2"
       "footer";
+  }
+}
+
+@media (max-width: 500px) {
+  nav ul {
+    flex-direction: column;
   }
 }
