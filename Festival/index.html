@@ -78,10 +78,10 @@
         <caption>Programa del sábado 12 de junio de 2027</caption>
         <thead>
           <tr>
-            <th>Hora</th>
-            <th>Actividad</th>
-            <th>Escenario o lugar</th>
-            <th>Duración</th>
+            <th scope="col">Hora</th>
+            <th scope="col">Actividad</th>
+            <th scope="col">Escenario o lugar</th>
+            <th scope="col">Duración</th>
           </tr>
         </thead>
         <tbody>
@@ -152,7 +152,7 @@
 
           <p>
             <label for="telefono">Teléfono</label><br>
-            <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}" placeholder="928123456">
+            <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}" placeholder="928123456" title="Nueve cifras, sin espacios">
           </p>
         </fieldset>
 
@@ -170,25 +170,25 @@
             </select>
           </p>
 
-          <p>Horario preferido *</p>
-          <p>
+          <fieldset>
+            <legend>Horario preferido *</legend>
             <input type="radio" id="manana" name="horario" value="mañana" required>
             <label for="manana">Mañana</label>
             <input type="radio" id="tarde" name="horario" value="tarde">
             <label for="tarde">Tarde</label>
             <input type="radio" id="noche" name="horario" value="noche">
             <label for="noche">Noche</label>
-          </p>
+          </fieldset>
 
-          <p>Servicios de interés</p>
-          <p>
+          <fieldset>
+            <legend>Servicios de interés</legend>
             <input type="checkbox" id="s-aparcamiento" name="servicios" value="aparcamiento">
             <label for="s-aparcamiento">Aparcamiento</label>
             <input type="checkbox" id="s-zona-infantil" name="servicios" value="zona infantil">
             <label for="s-zona-infantil">Zona infantil</label>
             <input type="checkbox" id="s-comida" name="servicios" value="comida">
             <label for="s-comida">Comida</label>
-          </p>
+          </fieldset>
 
           <p>
             <label for="comentarios">Comentarios</label><br>
